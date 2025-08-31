@@ -1,0 +1,149 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto',sans-serif;
+}
+.right-image{
+position: absolute;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+object-fit: cover;
+}
+body
+{
+    background-color: #fff;
+    color: #333;
+}
+.top-bar {
+background: #062C5E;
+color: white;
+font-size: 14px ;
+padding: 8px 20px;
+display: flex;
+justify-content: space-between;
+}
+.top-bar .left span,
+.top-bar .right span
+{ margin-right: 15px;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background: #fff;
+    border-bottom: 1px solid #eee;
+}
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+    color: #062C5E;
+}
+.nav a{
+    margin: 0 10px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+.header-right{
+    display: flex;
+    align-items: center;
+}
+.help-text{
+    margin-right: 15px;
+    font-size: 12px;
+    line-height: 1.4;
+}
+.apply-btn{
+    background-color: #FFC107;
+    border: none;
+    padding: 10px 18px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+}
+.hero{
+    background: url('https: //via .placeholder .com/ 1500ex 600px;')no-repeat center center/cover;
+    color: black;
+    padding: 100px 40px;
+    position: relative;
+    text-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+.hero-content{
+    max-width: 600px;
+}
+.hero h1{
+   font-size:42px;
+    margin-bottom: 20px;
+}
+.hero p{
+    margin-bottom: 30px;
+    font-size: 16px;
+}
+.hero-buttons button{
+    margin-right: 15px;
+    padding: 12px 24px;
+    font-size: 14px;
+    border:none ;
+    cursor: pointer;
+    border-radius: 4px;
+}
+.read-more{
+    background: #062C5E;
+    color: #fff;
+}
+.get-started{
+    background: #062C5E;
+    color: white;
+}
+
+
+.features{
+    background: #062C5E;
+    color: #fff;
+    padding: 60px 20px;
+    text-align: center;
+}
+.features h2{
+    font-size: 28px;
+    margin-bottom: 40px;
+}
+.feature-cards{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+.card{
+    background: white;
+    color: #333;
+    padding: 30px;
+    border-radius: 10px;
+    width: 150px;
+    font-size: 24px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.card h3{
+    font-size: 18px;
+    margin-top: 10px;
+}
+.card.language{
+    background-color: #007BFF;
+    color: white;
+}
+.card.business{
+    background-color: #8bc34a;
+    color:white;
+}
+.card.literature{
+    background-color: #f44336;
+    color: white;
+}
+.image{
+    max-width: 100%;
+    height: auto;
+    float: right;
+
+}
